@@ -1,0 +1,7 @@
+-r requirements.txt
+# Las pruebas no necesitan TensorFlow, pero sí tablas y matrices.
+numpy
+pandas
+pytest>=8,<10
+pytest-cov>=6,<8
+pytest-django>=4.9,<5

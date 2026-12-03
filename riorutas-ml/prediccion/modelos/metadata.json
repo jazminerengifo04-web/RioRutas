@@ -1,0 +1,90 @@
+{
+  "version": "1.0",
+  "datos": "simulados",
+  "mae_test": 2.3344,
+  "mae_base": 15.5134,
+  "filas": 400,
+  "filas_prueba": 80,
+  "rutas": [
+    {
+      "origen": "caballococha",
+      "destino": "iquitos",
+      "distancia_km": 311.0,
+      "sentidos": [
+        "surcada"
+      ]
+    },
+    {
+      "origen": "contamana",
+      "destino": "iquitos",
+      "distancia_km": 431.0,
+      "sentidos": [
+        "bajada"
+      ]
+    },
+    {
+      "origen": "iquitos",
+      "destino": "caballococha",
+      "distancia_km": 311.0,
+      "sentidos": [
+        "bajada"
+      ]
+    },
+    {
+      "origen": "iquitos",
+      "destino": "contamana",
+      "distancia_km": 431.0,
+      "sentidos": [
+        "surcada"
+      ]
+    },
+    {
+      "origen": "iquitos",
+      "destino": "nauta",
+      "distancia_km": 115.0,
+      "sentidos": [
+        "surcada"
+      ]
+    },
+    {
+      "origen": "iquitos",
+      "destino": "requena",
+      "distancia_km": 157.0,
+      "sentidos": [
+        "surcada"
+      ]
+    },
+    {
+      "origen": "iquitos",
+      "destino": "yurimaguas",
+      "distancia_km": 388.0,
+      "sentidos": [
+        "surcada"
+      ]
+    },
+    {
+      "origen": "nauta",
+      "destino": "iquitos",
+      "distancia_km": 115.0,
+      "sentidos": [
+        "bajada"
+      ]
+    },
+    {
+      "origen": "requena",
+      "destino": "iquitos",
+      "distancia_km": 157.0,
+      "sentidos": [
+        "bajada"
+      ]
+    },
+    {
+      "origen": "yurimaguas",
+      "destino": "iquitos",
+      "distancia_km": 388.0,
+      "sentidos": [
+        "bajada"
+      ]
+    }
+  ]
+}
